@@ -1,0 +1,8 @@
+# Server
+/node_modules
+/.env
+/uploads
+
+# Client
+/client/node_modules
+/client/dist
